@@ -13,8 +13,8 @@ All of them on **[hemal1k.github.io](https://hemal1k.github.io)**.
 | <img src="https://hemal1k.github.io/assets/hemipad.png" width="40"> | **[HeMiPad](https://github.com/Hemal1k/HeMiPad)** | Notepad in the Windows 11 look: dark mode, JSON / YAML colors, spell check, no internet |
 | <img src="https://hemal1k.github.io/assets/hemitube.png" width="40"> | **[HeMiTube](https://github.com/Hemal1k/HeMiTube)** | A browser extension for a calmer YouTube: real theater mode, dislikes back, the quality and codecs you want, no Shorts |
 | <img src="https://hemal1k.github.io/assets/hemimizer.png" width="40"> | **[HeMiMizer](https://github.com/Hemal1k/HeMiMizer)** | Gets a freshly installed Windows ready: drivers, programs through winget, your old settings, a cleaner Windows |
-| <img src="https://hemal1k.github.io/assets/hemidark.png" width="40"> | **[HeMi Dark](https://github.com/Hemal1k/HeMiDark)** | A dark Windows 11 style skin for VLC – 9 colors, every screen scaling |
 
 **Side projects:**
 - **[RaptureFoxtrot](https://github.com/Hemal1k/RaptureFoxtrot)** – an unofficial, small and fast configuration app for the Rapture FOXTROT Wired keyboard: lighting, key remapping, macros, profiles.
+- **[HeMi Dark](https://github.com/Hemal1k/HeMiDark)** – a dark Windows 11 style skin for VLC: 9 colors, every screen scaling.
 - **[HeMiCraft](https://github.com/Hemal1k/HeMiCraft)** – an industrial mod for Minecraft (Fabric, 26.3): machines, pipes, quarries and redstone wires, with volcanoes, ruins and a minimap.
