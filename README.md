@@ -15,6 +15,8 @@ All of them on **[hemal1k.github.io](https://hemal1k.github.io)**.
 | <img src="https://hemal1k.github.io/assets/hemimizer.png" width="40"> | **[HeMiMizer](https://github.com/Hemal1k/HeMiMizer)** | Gets a freshly installed Windows ready: drivers, programs through winget, your old settings, a cleaner Windows |
 | <img src="https://hemal1k.github.io/assets/hemidark.png" width="40"> | **[HeMi Dark](https://github.com/Hemal1k/HeMiDark)** | A dark Windows 11 style skin for VLC – 9 colors, every screen scaling |
 
-**Side project:** **[RaptureFoxtrot](https://github.com/Hemal1k/RaptureFoxtrot)** – an unofficial, small and fast configuration app for the Rapture FOXTROT Wired keyboard: lighting, key remapping, macros, profiles.
+**Side projects:**
+- **[RaptureFoxtrot](https://github.com/Hemal1k/RaptureFoxtrot)** – an unofficial, small and fast configuration app for the Rapture FOXTROT Wired keyboard: lighting, key remapping, macros, profiles.
+- **[HeMiCraft](https://github.com/Hemal1k/HeMiCraft)** – a Minecraft mod (Fabric, 26.3): the machines of IndustrialCraft 2, the pipes and quarries of BuildCraft and the wires of Project Red in one mod, with volcanoes, ruins and a minimap.
 
 Found a bug or have an idea? Open an issue in the project – thank you!
