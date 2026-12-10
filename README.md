@@ -18,6 +18,6 @@ All of them on **[hemal1k.github.io](https://hemal1k.github.io)**.
 
 | | Project | |
 |---|---|---|
-| <img src="https://raw.githubusercontent.com/Hemal1k/RaptureFoxtrot/HEAD/assets/icon-128.png" width="40"> | **[RaptureFoxtrot](https://github.com/Hemal1k/RaptureFoxtrot)** | An unofficial, small and fast configuration app for the Rapture FOXTROT Wired keyboard: lighting, key remapping, macros, profiles |
+| <img src="https://raw.githubusercontent.com/Hemal1k/RaptureFoxtrot/HEAD/assets/icon-128.png" width="40"> | **[Rapture Foxtrot](https://github.com/Hemal1k/RaptureFoxtrot)** | An unofficial, small and fast configuration app for the Rapture FOXTROT Wired keyboard: lighting, key remapping, macros, profiles |
 | <img src="https://raw.githubusercontent.com/Hemal1k/HeMiDark/HEAD/.github/icon.png" width="40"> | **[HeMi Dark](https://github.com/Hemal1k/HeMiDark)** | A dark Windows 11 style skin for VLC: 9 colors, every screen scaling |
 | <img src="https://raw.githubusercontent.com/Hemal1k/HeMiCraft/HEAD/src/main/resources/assets/hemicraft/icon.png" width="40"> | **[HeMiCraft](https://github.com/Hemal1k/HeMiCraft)** | An industrial mod for Minecraft (Fabric, 26.3): machines, pipes, quarries and redstone wires, with volcanoes, ruins and a minimap |
