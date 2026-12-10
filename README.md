@@ -17,6 +17,4 @@ All of them on **[hemal1k.github.io](https://hemal1k.github.io)**.
 
 **Side projects:**
 - **[RaptureFoxtrot](https://github.com/Hemal1k/RaptureFoxtrot)** – an unofficial, small and fast configuration app for the Rapture FOXTROT Wired keyboard: lighting, key remapping, macros, profiles.
-- **[HeMiCraft](https://github.com/Hemal1k/HeMiCraft)** – a Minecraft mod (Fabric, 26.3): the machines of IndustrialCraft 2, the pipes and quarries of BuildCraft and the wires of Project Red in one mod, with volcanoes, ruins and a minimap.
-
-Found a bug or have an idea? Open an issue in the project – thank you!
+- **[HeMiCraft](https://github.com/Hemal1k/HeMiCraft)** – an industrial mod for Minecraft (Fabric, 26.3): machines, pipes, quarries and redstone wires on one energy system, with volcanoes, ruins and a minimap.
