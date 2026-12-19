@@ -19,4 +19,3 @@ The easiest way to get them is **[HeMi Launcher](https://github.com/Hemal1k/HeMi
 | | Project | |
 |---|---|---|
 | <img src="https://raw.githubusercontent.com/Hemal1k/RaptureFoxtrot/HEAD/assets/icon-128.png" width="40"> | **[Rapture Foxtrot](https://github.com/Hemal1k/RaptureFoxtrot)** | A small, fast, unofficial configuration app for the Rapture FOXTROT Wired keyboard |
-| <img src="https://raw.githubusercontent.com/Hemal1k/HeMiCraft/HEAD/src/main/resources/assets/hemicraft/icon.png" width="40"> | **[HeMiCraft](https://github.com/Hemal1k/HeMiCraft)** | An industrial mod for Minecraft (Fabric): machines, pipes, quarries and new places to explore |
