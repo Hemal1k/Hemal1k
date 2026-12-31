@@ -1,6 +1,6 @@
 <p>
 <a href="https://github.com/Hemal1k/RustDock"><img src="https://raw.githubusercontent.com/Hemal1k/RustDock/HEAD/assets/RustDock.png" width="48" align="left" alt=""></a>
-<a href="https://github.com/Hemal1k/RustDock"><b>Rust Dock</b></a> &nbsp;·&nbsp; <a href="https://apps.microsoft.com/detail/9PCBKVST3TQ8">Microsoft Store</a><br>
+<a href="https://github.com/Hemal1k/RustDock"><b>Rust Dock</b></a> &nbsp;·&nbsp; <a href="https://apps.microsoft.com/detail/9PCBKVST3TQ8">Microsoft Store</a> &nbsp;·&nbsp; <a href="https://github.com/Hemal1k/RustDock/releases/latest">Download</a><br>
 A modern replacement for the Windows taskbar, with its own Start menu, control center and calendar.
 </p>
 
